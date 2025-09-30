@@ -8,17 +8,17 @@ Guide covers:
 
 **Chapter 1. To all your syncing needs.**
 ---
-- [ ] Syncing module's engines
-- [ ] Engine power-sharing feature
-- [ ] Syncing module's wings
-- [ ] Syncing module's shields
-- [ ] Syncing Ship System effects - First approach
-- [ ] Syncing Ship System effects - Second approach
+- Syncing module's engines
+- Engine power-sharing feature
+- Syncing module's wings
+- Syncing module's shields
+- Syncing Ship System effects - First approach
+- Syncing Ship System effects - Second approach
 
 **Chapter 2. Moving modules. From rotation to repositioning**
 ---
-- [ ] Moving Ship modules. Rotation and repositioning.
-- [ ] Chaining modules. Set Up
-- [ ] Chaining modules. Code
+- Moving Ship modules. Rotation and repositioning.
+- Chaining modules. Set Up
+- Chaining modules. Code
 
 This guide, to some extent retelling of guide: <https://fractalsoftworks.com/forum/index.php?topic=17097.0>, which is also referenced by **A Basic Guide to Modules**. But in more *organized* and *modular* format with pointing out stuff referenced guide skips over. 
