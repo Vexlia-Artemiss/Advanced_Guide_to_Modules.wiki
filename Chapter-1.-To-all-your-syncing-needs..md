@@ -1,3 +1,25 @@
+## Chapter 1. To all your syncing needs.
+
+The first thing you could notice after creating your own modular ship is the fact modules by themselves don't actually interact with Mothership. They don't activate engines at all or in sync with mothership, fighters fly how module wants and ignore your commands and shipsystem only affects mothership. What the problem, you may ask? The answer is simple, as you should know after reading **A Basic Guide to Modules**, modules are in fact are just AI controlled ships with limited mobility. And through some AI behavior can be controlled using tags in `ship.csv`, most complex stuff falls in your own codding hands.
+
+In this chapter we go over most basic things you potentially would want to sync. But before we dive in coding and concrete application lets talk about what you actually need to implement it.
+
+There are several ways to interact with modules, but all of them have one common quality: they all advance in combat. In other words, they run every frame while the ship is in combat. Here are few of the most common examples:
+
+- Hullmods (with `advanceInCombat()` method)
+- Weapon's Every frame scripts (weapon with script defined in `"everyFrameEffect"` in `.weapon`)
+- Shipsystems
+
+For module syncing (and some movement) the simplest way is hullmods. It is easy to insure they are always active using build-in hullmods and there is no intersection with other effects of which we may worry about. 
+
+Weapon scripts are mostly used for custom weapons (punching, super missiles or launching ships) and require custom coding, so they mostly out of scope of this guide, even if guide should give you some basis to get started in Chapter 2.
+
+And when it comes to shipsystems, effects only limited by imagination and coding ability, but most of them could include moving and rotating modules.
+
+Most of this guide will work with hullmods, and their `advanceInCombat()` method, outside some specific cases which I will point out. In most cases hullmod goes on Mothership, but you could access mothership through module as well if you need it [2].
+
+### Syncing module's engines.
+
 Syncing engines on modules. Always great visual element and sometimes absolutely needed if your Mothership has dedicated Engine module.
 
 > Note: **to sync the engines the mothership should have at least one engine.**
@@ -56,9 +78,49 @@ If you're designing a modular ship, where bulk of its engines are on the modules
 
 To implement it, you need to calculate how modules engines should affect ship power. Lucky for you, the modding community figured it out already.
 
-
-
-
+```
+// Disabled Engines on modules have effect on Core ship thrust  
+void ModuleEnginesAffectThrust(ShipAPI parent, List<ShipAPI> children) {  
+  
+    ShipEngineControllerAPI ec = parent.getEngineController();  
+    if (ec != null) {  
+  
+       // Full mass of the ship with the modules  
+       float originalMass = 2500;  
+  
+       // Amount of engines on core ship and all modules combined  
+       int originalEngines = 18;  
+  
+       float thrustPerEngine = originalMass / originalEngines;  
+  
+       /* Don't count parent's engines for this stuff - game already affects stats */  
+       float workingEngines = ec.getShipEngines().size();  
+       for (ShipAPI child : children) {  
+          if ((child.getParentStation() == parent) && (child.getStationSlot() != null) && child.isAlive()) {  
+             ShipEngineControllerAPI cec = child.getEngineController();  
+             if (cec != null) {  
+                float contribution = 0f;  
+                for (ShipEngineControllerAPI.ShipEngineAPI ce : cec.getShipEngines()) {  
+                   if (ce.isActive() && !ce.isDisabled() && !ce.isPermanentlyDisabled() && !ce.isSystemActivated()) {  
+                      contribution += ce.getContribution();  
+                   }  
+                }  
+                workingEngines += cec.getShipEngines().size() * contribution;  
+             }  
+          }  
+       }  
+  
+       float thrust = workingEngines * thrustPerEngine;  
+       float enginePerformance = thrust / Math.max(1f, parent.getMassWithModules());  
+       parent.getMutableStats().getAcceleration().modifyMult("hullmodID", enginePerformance);  
+       parent.getMutableStats().getDeceleration().modifyMult("hullmodID", enginePerformance);  
+       parent.getMutableStats().getTurnAcceleration().modifyMult("hullmodID", enginePerformance);  
+       parent.getMutableStats().getMaxTurnRate().modifyMult("hullmodID", enginePerformance);  
+       parent.getMutableStats().getMaxSpeed().modifyMult("hullmodID", enginePerformance);  
+       parent.getMutableStats().getZeroFluxSpeedBoost().modifyMult("hullmodID", enginePerformance);  
+    }  
+}
+```
 
 ### Syncing Wings
 
