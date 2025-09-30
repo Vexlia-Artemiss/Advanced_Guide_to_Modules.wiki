@@ -6,7 +6,7 @@ Reader should read through above-mentioned guides first and have general underst
 
 Guide covers:
 
-### Chapter 1. To all your syncing needs.**
+**Chapter 1. To all your syncing needs.**
 ---
 - [ ] Syncing module's engines
 - [ ] Engine power-sharing feature
@@ -15,7 +15,7 @@ Guide covers:
 - [ ] Syncing Ship System effects - First approach
 - [ ] Syncing Ship System effects - Second approach
 
-### Chapter 2. Moving modules. From rotation to repositioning**
+**Chapter 2. Moving modules. From rotation to repositioning**
 ---
 - [ ] Moving Ship modules. Rotation and repositioning.
 - [ ] Chaining modules. Set Up
