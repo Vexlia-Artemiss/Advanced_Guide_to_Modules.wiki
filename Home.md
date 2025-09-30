@@ -1,10 +1,8 @@
 This guide cover some points and implementation questions missing from great guides:
-- A Basic Guide to Modules
-- A Technical Guide To Armor Modules
+- **A Basic Guide to Modules**
+- **A Technical Guide To Armor Modules**
 
-Reader should read through above-mentioned guides first and have general understanding of how modules behave and work.
-
-Guide covers:
+Reader should read through **A Basic Guide to Modules** first and have general understanding of how modules behave and work.
 
 **Chapter 1. To all your syncing needs.**
 ---
