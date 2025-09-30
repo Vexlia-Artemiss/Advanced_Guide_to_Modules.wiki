@@ -4,6 +4,8 @@ This guide cover some points and implementation questions missing from great gui
 
 Reader should read through **A Basic Guide to Modules** first and have general understanding of how modules behave and work.
 
+This guide, to some extent retelling of guide: <https://fractalsoftworks.com/forum/index.php?topic=17097.0>, which is also referenced by **A Basic Guide to Modules**. But in more *organized* and *modular* format with pointing out stuff referenced guide skips over.
+
 **Chapter 1. To all your syncing needs.**
 ---
 - Syncing module's engines
