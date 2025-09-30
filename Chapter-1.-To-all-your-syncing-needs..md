@@ -1,8 +1,3 @@
-## Chapter 1. To all your syncing needs.
-
-***
-
-
 The first thing you could notice after creating your own modular ship is the fact modules by themselves don't actually interact with Mothership. They don't activate engines at all or in sync with mothership, fighters fly how module wants and ignore your commands and shipsystem only affects mothership. What the problem, you may ask? The answer is simple, as you should know after reading **A Basic Guide to Modules**, modules are in fact are just AI controlled ships with limited mobility. And through some AI behavior can be controlled using tags in `ship.csv`, most complex stuff falls in your own codding hands.
 
 In this chapter we go over most basic things you potentially would want to sync. But before we dive in coding and concrete application lets talk about what you actually need to implement it.
