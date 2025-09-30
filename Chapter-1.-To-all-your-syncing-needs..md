@@ -21,6 +21,10 @@ And when it comes to shipsystems, effects only limited by imagination and coding
 
 Most of this guide will work with hullmods, and their `advanceInCombat()` method, outside some specific cases which I will point out. In most cases hullmod goes on Mothership, but you could access mothership through module as well if you need it [2].
 
+***
+
+***
+
 ### Syncing module's engines.
 
 Syncing engines on modules. Always great visual element and sometimes absolutely needed if your Mothership has dedicated Engine module.
@@ -72,8 +76,9 @@ And let's now check how ship looking:
 
 // PICTURE
 
-Nice, now all engines work together. But for sure, it isn't the ending of our possibilities. With some more code, we can make sure the modules behaves the same as mothership in all needed cases. 
+Nice, now all engines work together. But for sure, it isn't the ending of our possibilities. With some more code, we can make sure the modules behaves the same as mothership in all needed cases.
 
+***
 
 ### Engine power-sharing feature
 
