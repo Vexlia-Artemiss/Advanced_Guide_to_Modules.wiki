@@ -6,7 +6,7 @@ Reader should read through **A Basic Guide to Modules** first and have general u
 
 This guide, to some extent retelling of guide: <https://fractalsoftworks.com/forum/index.php?topic=17097.0>, which is also referenced by **A Basic Guide to Modules**. But in more *organized* and *modular* format with pointing out stuff referenced guide skips over.
 
-**1. To all your syncing needs.**
+[**1. To all your syncing needs.**](https://github.com/Vexlia-Artemiss/Advanced_Guide_to_Modules/wiki/1.-To-all-your-syncing-needs.)
 ---
 - Syncing module's engines
 - Engine power-sharing feature
