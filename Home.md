@@ -22,6 +22,7 @@ This guide, to some extent retelling of guide: <https://fractalsoftworks.com/for
 - Chaining modules. Code
 
 
-###Credits
+### Credits
 [Dark.Revenant](https://fractalsoftworks.com/forum/index.php?action=profile;u=125) for most module syncing code.
+
 [Sinosauropteryx](https://fractalsoftworks.com/forum/index.php?action=profile;u=9333) for original guide on moving and chaining modules
