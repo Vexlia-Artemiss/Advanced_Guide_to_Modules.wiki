@@ -21,4 +21,7 @@ This guide, to some extent retelling of guide: <https://fractalsoftworks.com/for
 - Chaining modules. Set Up
 - Chaining modules. Code
 
-This guide, to some extent retelling of guide: <https://fractalsoftworks.com/forum/index.php?topic=17097.0>, which is also referenced by **A Basic Guide to Modules**. But in more *organized* and *modular* format with pointing out stuff referenced guide skips over. 
+
+###Credits
+[Dark.Revenant](https://fractalsoftworks.com/forum/index.php?action=profile;u=125) for most module syncing code.
+[Sinosauropteryx](https://fractalsoftworks.com/forum/index.php?action=profile;u=9333) for original guide on moving and chaining modules
