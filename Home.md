@@ -2,7 +2,7 @@ This guide cover some points and implementation questions missing from great gui
 - **A Basic Guide to Modules**
 - **A Technical Guide To Armor Modules**
 
-Reader should read through **A Basic Guide to Modules** first and have general understanding of how modules behave and work.
+Reader should read through **A Basic Guide to Modules** first and have general understanding of how modules behave and work. Also reader should have grasp of SS coding and use IDE (most used by SS modding community is IntelliJ IDEA - [Setup Guide](https://starsector.wiki.gg/wiki/IntelliJ_IDEA_Setup) )
 
 This guide, to some extent retelling of guide: <https://fractalsoftworks.com/forum/index.php?topic=17097.0>, which is also referenced by **A Basic Guide to Modules**. But in more *organized* and *modular* format with pointing out stuff referenced guide skips over.
 
